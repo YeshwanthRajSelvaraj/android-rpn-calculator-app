@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf8'?>
+<resources>
+  <color name="background">#f3e5f5</color>
+  <color name="btn_clear_bg">#d50000</color>
+  <color name="btn_equal_bg">#00c853</color>
+  <color name="btn_number_bg">#455a64</color>
+  <color name="btn_op_bg">#7e57c2</color>
+  <color name="btn_sci_bg">#37474f</color>
+  <color name="calc_screen_bg">#263238</color>
+  <color name="calc_screen_result">#00e676</color>
+  <color name="calc_screen_text">#eceff1</color>
+  <color name="primary">#4a148c</color>
+  <color name="surface">#ffffff</color>
+  <color name="text_secondary">#757575</color>
+  <string name="app_name">SmartCalc</string>
+</resources>
