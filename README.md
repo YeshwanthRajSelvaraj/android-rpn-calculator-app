@@ -79,3 +79,7 @@ Reconstructed from the standalone Android APK using its bytecode and layout reso
 The stack evaluator includes [regression tests](app/src/test/java/com/lab/smartcalc/EvaluatorTest.java) covering operator precedence, angle units, and invalid expressions.
 
 Debug builds are provided for local testing and verification.
+
+---
+
+If you find this project useful, please consider giving it a ⭐ star!
